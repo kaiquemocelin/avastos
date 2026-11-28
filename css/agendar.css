@@ -29,9 +29,9 @@ body{
     gap: 30px;
 }
 
-.agenda{
-    text-decoration: none;
-    color: #00FFFF;
+.decoration{
+   text-decoration: none;
+   color: #FFF;
 }
 
 .botoes-nav{
@@ -40,9 +40,9 @@ body{
     gap: 16px;
 }
 
-.decoration{
-   text-decoration: none;
-   color: #FFF;
+.agenda{
+    text-decoration: none;
+    color: #00FFFF;
 }
 
 .btn-cadastro{
@@ -50,6 +50,16 @@ body{
    border-radius: 3px;
    padding: 5px 5px;
    background-color: #00FFFF;
+}
+
+.principal{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.separar{
+    display: grid;
 }
 
 .azul{
@@ -63,14 +73,10 @@ body{
     margin: 20px;
 }
 
-.principal{
+.azul-um{
     display: flex;
+    color: #00FFFF;
     align-items: center;
-    gap: 20px;
-}
-
-.separar{
-    display: grid;
 }
 
 .primeira-caixa{
@@ -79,7 +85,7 @@ body{
     border: 1px solid #00FFFF;
     border-radius: 14px;
     width: 700px;
-    height: 635px;
+    height: 680px;
 }
 
 .parte-cima{
@@ -119,21 +125,6 @@ body{
 
 }
 
-#idhorario{
-    border: 1px solid #00FFFF;
-    background-color: #050D0A;
-    color: #FFF;
-    border-radius: 7px;
-    width: 270px;
-    height: 50px;
-}
-
-.data{
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
 #idata{
     background-color: #050D0A;
     color: #FFF;
@@ -141,6 +132,16 @@ body{
     width: 270px;
     height: 50px;
     border-radius: 7px;
+    gap: 5px;
+}
+
+#idhorario{
+    border: 1px solid #00FFFF;
+    background-color: #050D0A;
+    color: #FFF;
+    border-radius: 7px;
+    width: 270px;
+    height: 50px;
 }
 
 #idmotivo{
@@ -152,11 +153,6 @@ body{
     height: 200px;
 }
 
-.motivo-ou-observacoes{
-    display: grid;
-    width: 600px;
-}
-
 .check{
     border-bottom: 1px solid #00FFFF;
     margin-top: 25px;
@@ -164,17 +160,17 @@ body{
     padding: 10px;
 }
 
+.ultimo-da-primeira-caixa{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .btn-button{
     background-color: #00FFFF;
     border: none;
     border-radius: 3px;
     padding: 10px 10px;
-}
-
-.ultimo-da-primeira-caixa{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
 
 .segunda-caixa{
@@ -187,11 +183,14 @@ body{
     height: 300px;
 }
 
-.p-com-efeito{
-    background-color: #17261D;
-    
+.informar{
+    margin-left: 11px;
 }
 
+.p-com-efeito{
+    border-left: 3px solid #D4FF9D;
+    background-color: #17261D;
+}
 
 .rodape{
   display: flex;
@@ -210,14 +209,18 @@ body{
   text-decoration: none;
   color: #00FFFF;
 }
-
-
-.parte-um-rodape{
-  margin-bottom: 17px;
+.parte-um{
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
 }
 
 .parte-um-rodape h2{
   margin: 10px;
+}
+
+.social{
+    margin-bottom: 7px
 }
 
 .seila{

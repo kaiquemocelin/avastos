@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,41 +8,39 @@
     <script src="https://kit.fontawesome.com/b5b8108e4e.js" crossorigin="anonymous"></script>
   </head>
   <body>
-
-    <header>
+    <header class="home">
       <div class="logo">
         <img src="../img/logo.png" alt="">
-        <h2 class="marca">Avas<span>tos</span></h2>
+        <h2>Avas<span class="num">tos</span></h2>
       </div>
 
-      <nav>
-        <div class="navegacao">
-          <a href="#inicio">Início</a></li>
-          <a href="#servicos">Serviços</a></li>
-          <a href="#suporte">Suporte</a></li>
-          <a href="#agendar">Agendar</a></li>
-          <a href="#consultas">Minhas Consultas</a></li>
-        </div>
-        <div class="botoes-nav">
-          <span class="btn-entrar">Entrar</span>
-          <button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
-        </div>
+      <nav class="navegacao">
+          <a class="decoration" href="#inicio">Início</a></li>
+          <a class="decoration" href="#servicos">Serviços</a></li>
+          <a class="decoration" href="#suporte">Suporte</a></li>
+          <a class="decoration" href="#agendar">Agendar</a></li>
+          <a class="decoration" href="#consultas">Minhas Consultas</a></li>
       </nav>
+
+      <div class="btns-botoes">
+        <a href="#entrar" class="btn-entrar">Entrar</a>
+        <button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+      </div>
     </header>
     
     <main>
 
-      <section>
+      <section class="inicio-pricipal">
         <div class="esquerda">
           <div class="esquerda-infos">
-            <h2><img src="../img/circulo.png" alt="">CUIDADO PÚBLICO, MAIS PERTO DE VOCÊ</h2>
-            <h3>Sua Saúde em dia. <br> Sem Complicações</h3>
+            <p class="paragrafo-1"><i class="fa-solid fa-circle"></i>CUIDADO PÚBLICO, MAIS PERTO DE VOCÊ</p>
+            <h1 class="separar">Sua Saúde em dia. <br> <span class="num">Sem Complicações</span></h1>
             <p>Encontre serviços de saúde, agende atendimentos e acompanhe suas consultas em um só lugar.</p>
           </div>
 
           <div class="esquerda-btn">
             <button class="btn-agendar">Agendar Atendimento</button>
-            <span class="btn-conhecer-servicos">Conhecer os serviços<i class="fa-solid fa-arrow-right-long"></i></span>
+            <a href="#conhecer os servocos" class="btn-conhecer-servicos">Conhecer os serviços<i class="fa-solid fa-arrow-right-long"></i></a>
           </div>
 
           <div class="esquerda-ultima-info">
@@ -51,67 +49,95 @@
         </div>
 
         <div class="direita-primeira-imagem">
-          <img src="../img/IMG MEDICO.png" alt="">
+          <img src="../img/IMG MEDICO.png" alt="image" width="300px" height="300px">
         </div>
       </section>
 
-      <section class="infos-numeradas">
+      <section class="infos-numerados">
         <div class="infos-numeradas">
-          <hr>
-          <h4><img src="../img/barra-de-etapas/01.png" alt="">Encontre o serviço que precisa</h4>
-          <h4><img src="../img/barra-de-etapas/02.png" alt="">Escolha data e horário disponíveis</h4>
-          <h4><img src="../img/barra-de-etapas/03.png" alt="">Acompanhe sua consulta online</h4>
-          <h4><span>Simples Assim<i class="fa-duotone fa-thin fa-arrow-up-right"></i></span></h4>
-          <hr>
+
+          <div class="um-dois-tres">
+            <span class="num">01</span><h4>Encontre o serviço que precisa</h4>
+          </div>
+          <div class="um-dois-tres">
+            <span class="num">02</span><h4>Escolha data e horário disponíveis</h4>
+          </div>
+          <div class="um-dois-tres">
+            <span class="num">03</span><h4>Acompanhe sua consulta online</h4>
+          </div>
+        </div>
+
+        <div class="a-direita">
+          <h4><span class="num">Simples Assim<i class="fa-duotone fa-thin fa-arrow-up-right"></i></span></h4>
         </div>
       </section>
 
       <section class="primeira-caixa">
         <div class="titulo-caixa">
-          <img src="../img/hexagono-dois.png" alt="">
+          <i class="fa-solid fa-hexagon"></i>
           <h2>Encontre o atendimento ideal para você</h2>
           <p>Conheça nossos serviços especializados e encontre o cuidado certo para as suas necessidades.</p>
         </div>
-        <div class="protese">
-          <img src="../img/protese.png" alt="">
-          <h2>Prótese</h2>
-          <p>Informações sobre serviços para pessoas que necessitam de próteses.</p>
+
+        <div class="cards">
+
+          <div class="protese">
+            <div class="iconi">
+              <i class="fa-solid fa-person-cane"></i>
+            </div>
+
+            <h2>Prótese</h2>
+            <p>Informações sobre serviços para pessoas que<br> necessitam de próteses.</p>
+          </div>
+
+          
+          <div class="reabilitacao">
+            <div class="iconi">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h2>Reabilitação</h2>
+            <p>Acompanhamento e recuperação funcional.</p>
+          </div>
+
+          <div class="atendimentos-especializados">
+            <div class="iconi">
+              <i class="fa-solid fa-stethoscope"></i>
+            </div>
+            <h2>Atendimentos especializados</h2>
+            <p>Orientações sobre cuidados especializados.</p>
+          </div>
+
+          <div class="acompanhamento">
+            <div class="iconi">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <h2>Acompanhamento</h2>
+            <p>Continuidade do cuidado e consultas de retorno.</p>
+          </div> 
         </div>
 
-        <div class="reabilitacao">
-          <img src="../img/reabilitacao.png" alt="">
-          <h2>Reabilitação</h2>
-          <p>Acompanhamento e recuperação funcional.</p>
-        </div>
-
-        <div class="atendimentos-especializados">
-          <img src="../img/atendimento-especializado.png" alt="">
-          <h2>Atendimentos especializados</h2>
-          <p>Orientações sobre cuidados especializados.</p>
-        </div>
-
-        <div class="acompanhamento">
-          <img src="../img/acompanhamento.png" alt="">
-          <h2>Acompanhamento</h2>
-          <p>Continuidade do cuidado e consultas de retorno.</p>
-        </div>
-        <div class="btn-ver-todos-servicos">
-          <button>Ver todos os serviços<i class="fa-solid fa-arrow-right-long"></i></button>
-        </div>
+            <button class="btn-ver-servicos">Ver todos os serviços<i class="fa-solid fa-arrow-right-long"></i></button>
+        
       </section>
       <br><br>
 
       <section class="segunda-e-terceira-caixa">
         <div class="suporte-ao-paciente">
-          <span><img src="../img/paciente.png" alt="">SUPORTE AO PACIENTE</span>
-          <h2>Tem dificuldade?<span><br>Estamos aqui para ajudar!</span></h2>
+          <div class="suporte-paciente">
+            <i class="fa-regular fa-user"></i><span>SUPORTE AO PACIENTE</span>
+          </div>
+          <h2>Tem dificuldade?<span class="num"><br>Estamos aqui para ajudar!</span></h2>
           <p>Encontre orientações sobre cadastro, consultas e utilização da plataforma</p>
           <button class="btn-acessar-suporte">Acessa suporte<i class="fa-solid fa-arrow-right-long"></i></button>
         </div>
         <br><br>
         <div class="area-do-paciente">
-          <span><img src="../img/paciente.png" alt="">ÁREA DO PACIENTE</span>
-          <h2>Organize seus <span><br>cuidados de saúde</span></h2>
+          <div class="area-paciente">
+             <i class="fa-regular fa-user"></i>
+            <span>ÁREA DO PACIENTE</span>
+          </div>
+          
+          <h2>Organize seus <span class="num"><br>cuidados de saúde</span></h2>
           <p>Consulte a área de compromissos ou crie seu cadastro para conhecer a demonstração.</p>
           <button class="fazer-cadastro">Fazer cadastro</button>
           <button class="ver-consultas">Ver consultas</button>
@@ -120,42 +146,42 @@
       <br><br>
 
     </main>
-
-    <footer>
-      <hr>
-
-      <h2><img class="hexagono" src="../img/hexagono.png" alt="">Avastos</h2>
-
-      <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor</p>
-
-      <ul>
-        <h2>Acesso Rápido</h2>
-        <li>Início<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Serviços<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Meus Compromissos<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Fazer cadastro<i class="fa-solid fa-arrow-right-long"></i></li>
-      </ul>
-
-      <ul>
-        <h2>Suporte</h2>
-        <li>Fale Conosco<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Perguntas frequentes<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Ajuda<i class="fa-solid fa-arrow-right-long"></i></li>
-      </ul>
-
-      <div class="footer-redes-socias">
-        <h2>NOS ACOMPANHE</h2>
-        <a href="#"><img src="../img/nos-acompanhe/instagram.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/email.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/facebook.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/youtube.png" alt=""></a>
-      </div>
-      <hr>
-
-      <p class="direitos-reservados">© 2026 Avastos. Todos os direitos reservados</p>
-      <p>Juntos por uma vida melhor.</p>
-
-    </footer>
-    
   </body>
+
+    <footer class="rodape">
+        <div class="parte-um">
+
+          <div class="parte-um-rodape">
+            <h2 class="num"><i class="fa-solid fa-hexagon"></i>Avastos</h2>
+            <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor</p>
+          </div>
+
+          <div class="redes-sociais">
+            <h2 class="num">NOS ACOMPANHE</h2>
+            <a class="sociais" href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a class="sociais" href="#"><i class="fa-regular fa-envelope"></i></a>
+            <a class="sociais" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="sociais" href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+         <ul>
+           <h2 class="num">Acesso Rápido</h2>
+           <li class="seila">Início<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Serviços<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Meus Compromissos<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Fazer cadastro<i class="fa-solid fa-arrow-right-long"></i></li>
+         </ul>
+
+          <ul>
+           <h2 class="num">Suporte</h2>
+           <li class="seila">Fale Conosco<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Perguntas frequentes<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Ajuda<i class="fa-solid fa-arrow-right-long"></i></li>
+          </ul>
+
+      <div class="direitos-reservados">
+        <p>© 2026 Avastos. Todos os direitos reservados</p>
+        <p>Juntos por uma vida melhor.</p>
+      </div>
+    </footer>
 </html>
