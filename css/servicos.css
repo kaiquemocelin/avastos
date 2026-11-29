@@ -39,7 +39,7 @@ body{
 .botoes-nav{
     display: flex;
     gap: 10px;
-    margin-right: 32px;
+    margin-right: 25px;
 }
 
 .btn-agendamento{
@@ -55,6 +55,7 @@ body{
     display: grid;
     gap: 10px;
     margin-left: 25px;
+    margin-top: 30px;
 }
 
 .cima{
@@ -73,7 +74,7 @@ body{
 .primeira-caixa{
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 23px;
     margin-bottom: 40px;
     margin-left: 25px;
 }
@@ -109,7 +110,7 @@ body{
 .segunda-caixa{
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 23px;
     margin-left: 25px;
 }
 
@@ -143,7 +144,7 @@ body{
     margin-top: 45px;
     margin-bottom: 50px;
     padding: 40px 20px;
-    width: 1155px;
+    width: 1163px;
     margin-left: 25px;
 }
 
