@@ -9,58 +9,60 @@
   </head>
   <body>
 
-    <header>
+    <header class="hero">
       <div class="logo">
         <img src="../img/logo.png" alt="">
-        <h2 class="marca">Avas<span>tos</span></h2>
+        <h2 class="marca">Avas<span class="azul">tos</span></h2>
       </div>
 
-      <nav>
-        <div class="navegacao">
-          <a href="#inicio">Início</a></li>
-          <a href="#servicos">Serviços</a></li>
-          <a href="#suporte">Suporte</a></li>
-          <a href="#agendar">Agendar</a></li>
-          <a href="#consultas">Minhas Consultas</a></li>
-        </div>
-        <div class="botoes-nav">
-          <span class="btn-entrar">Entrar</span>
-          <button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
-        </div>
+      <nav class="navegacao">
+          <a class="none" href="#inicio">Início</a></li>
+          <a class="none" href="#servicos">Serviços</a></li>
+          <a class="none" href="#suporte">Suporte</a></li>
+          <a class="none" href="#agendar">Agendar</a></li>
+          <a class="none" href="#consultas">Minhas Consultas</a></li>
       </nav>
-    </header>
-    <hr>
+        <div class="botoes-nav">
+  
+          <button class="btn-agendamento">Consultar agendamento<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+        </div>
     
-    <main>
+    </header>
+
+    
+    <main class="principal">
 
       <section class="superior-do-site">
-        <div>
+        <div class="cima">
           <p>AVASTOS/SERVIÇOS</p>
-          <p>CUIDADO E ORIENTAÇÃO</p>
-
-          <h1>Nossos serviços</h1>
-
-          <p>Conheça áreas de cuidado e encontre informações para entender quais serviços podem atender às suas necessidades</p>
+          <p class="azul">CUIDADO E ORIENTAÇÃO</p>
         </div>
+
+        <div class="meio"></div>
+          <h1 class="azul">Nossos serviços</h1>
+        </div>
+
+          <p class="baixo">Conheça áreas de cuidado e encontre informações para entender quais serviços podem atender às suas necessidades</p>
+        
       </section>
 
       <section class="primeira-caixa">
         <div class="proteses-e-orteses">
           <img src="../img/protese.png" alt="">
           <h2>Próteses e órteses</h2>
-          <p>Orientações sobre avaliação, indicação e acompanhamento de pessoas que necessitam desses recursos.</p>
+          <p class="item">Orientações sobre avaliação, indicação e acompanhamento de pessoas que necessitam desses recursos.</p>
         </div>
 
         <div class="reabilitacao">
           <img src="../img/reabilitacao-servicos.png" alt="">
           <h2>Reabilitação</h2>
-          <p>Cuidados para apoiar a recuperação e promover autonomia e funcionalidade.</p>
+          <p class="item">Cuidados para apoiar a recuperação e promover autonomia e funcionalidade.</p>
         </div>
 
         <div class="atendimentos-especializados">
           <img src="../img/atendimento-especializado-servicos.png" alt="">
           <h2>Reabilitação</h2>
-          <p>Acompanhamento e recuperação funcional.</p>
+          <p class="item">Acompanhamento e recuperação funcional.</p>
         </div>
       </section>
 
@@ -68,64 +70,65 @@
         <div class="acompanhamento">
           <img src="../img/acompanhamento-servicos.png" alt="">
           <h2>Acompanhamento</h2>
-          <p>Organização de retornos e continuidade do cuidado ao longo do tempo.</p>
+          <p class="item">Organização de retornos e continuidade do cuidado ao longo do tempo.</p>
         </div>
 
         <div class="prevencao">
-          <img src="../img/prevencao-e-bem-estar.png" alt="">
-          <h2>Prevenção e bem-estar</h2>
-          <p>Orientações gerais para prevenção e promoção da saúde.</p>
+          <div class="naosei">
+            <img src="../img/prevencao-e-bem-estar.png" alt="">
+            <h2>Prevenção e bem-estar</h2>
+          </div>
+          <p class="item">Orientações gerais para prevenção e promoção da saúde.</p>
         </div>
         <div class="acessibilidade">
           <img src="../img/acessibilidade.png" alt="">
           <h2>Acessibilidade</h2>
-          <p>Conteúdo pensado para facilitar a navegação e apoiar diferentes necessidades.</p>
+          <p class="item">Conteúdo pensado para facilitar a navegação e apoiar diferentes necessidades.</p>
         </div>
       </section>
 
       <section class="terceira-caixa">
         <h2>Precisa de orientação</h2>
         <p>Nossa página de suporte reúne os canais e as dúvidas mais comuns sobre a plataforma.</p>
-        <button>Ir para suporte<i class="fa-solid fa-arrow-right-long"></i></button>
+        <button class="butoon">Ir para suporte<i class="fa-solid fa-arrow-right-long"></i></button>
       </section>
 
     </main>
 
-    <footer>
-      <hr>
+    <footer class="rodape">
+        <div class="parte-um">
 
-      <h2><img class="hexagono" src="../img/hexagono.png" alt="">Avastos</h2>
+          <div class="parte-um-rodape">
+            <h2 class="azul"><i class="fa-solid fa-hexagon"></i>Avastos</h2>
+            <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor</p>
+          </div>
 
-      <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor</p>
+          <div class="redes-sociais">
+            <h2 class="azul">NOS ACOMPANHE</h2>
+            <a class="sociais" href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a class="sociais" href="#"><i class="fa-regular fa-envelope"></i></a>
+            <a class="sociais" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="sociais" href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+         <ul>
+           <h2 class="azul">Acesso Rápido</h2>
+           <li class="seila">Início<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Serviços<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Meus Compromissos<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Fazer cadastro<i class="fa-solid fa-arrow-right-long"></i></li>
+         </ul>
 
-      <ul>
-        <h2>Acesso Rápido</h2>
-        <li>Início<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Serviços<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Meus Compromissos<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Fazer cadastro<i class="fa-solid fa-arrow-right-long"></i></li>
-      </ul>
+          <ul>
+           <h2 class="azul">Suporte</h2>
+           <li class="seila">Fale Conosco<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Perguntas frequentes<i class="fa-solid fa-arrow-right-long"></i></li>
+           <li class="seila">Ajuda<i class="fa-solid fa-arrow-right-long"></i></li>
+          </ul>
 
-      <ul>
-        <h2>Suporte</h2>
-        <li>Fale Conosco<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Perguntas frequentes<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Ajuda<i class="fa-solid fa-arrow-right-long"></i></li>
-      </ul>
-
-      <div class="footer-redes-socias">
-        <h2>NOS ACOMPANHE</h2>
-        <a href="#"><img src="../img/nos-acompanhe/instagram.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/email.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/facebook.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/youtube.png" alt=""></a>
+      <div class="direitos-reservados">
+        <p>© 2026 Avastos. Todos os direitos reservados</p>
+        <p>Juntos por uma vida melhor.</p>
       </div>
-      <hr>
-
-      <p class="direitos-reservados">© 2026 Avastos. Todos os direitos reservados</p>
-      <p>Juntos por uma vida melhor.</p>
-
     </footer>
-    
-  </body>
 </html>
