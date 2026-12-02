@@ -1,0 +1,215 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  color: #FFF;
+  background-color: #050D0A;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 10px 30px 10px;
+}
+
+.azul{
+    color: #00FFFF;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.navegacao{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navegacao a{
+    text-decoration: none;
+    color: #FFF;
+}
+
+.btn-agendamento{
+    background-color: #00FFFF;
+    border: none;
+    width: 180px;
+    height: 30px;
+    border-radius: 4px;
+}
+
+.superior-do-site p{
+    padding: 5px 10px 0px 10px;
+}
+
+.superior-do-site h1{
+    padding: 7px 10px 10px 10px;
+}
+
+.primeira-section{
+    border: 1px solid #00FFFF;
+    width: 1230px;
+    height: 480px;
+    border-radius: 4px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.info-superior{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    margin-top: 15px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.superior{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn{
+    display: flex;
+    gap: 10px;
+}
+
+.btn-azul{
+    background-color: #00FFFF;
+    width: 70px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+}
+
+.btn-transparente{
+    background-color: #050D0A;
+    border: 1px solid #00FFFF;
+    color: #FFF;
+    width: 100px;
+    height: 30px;
+    border-radius: 3px;
+}
+
+.consultas{
+    display: grid;
+    gap: 30px;
+}
+
+.consultas-cardiologicas{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #00FFFF;
+    width: 1110px;
+    height: 85px;
+    border-radius: 5px;
+    margin-left: 50px;
+    padding: 0px 10px 0px 10px;
+}
+
+.consulta{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.elementos{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.consultas-rotina{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #00FFFF;
+    width: 1110px;
+    height: 85px;
+    border-radius: 5px;
+    margin-left: 50px;
+    padding: 0px 10px 0px 10px;
+}
+
+.consultas-geral{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #00FFFF;
+    width: 1110px;
+    height: 85px;
+    border-radius: 5px;
+    margin-left: 50px;
+    padding: 0px 10px 0px 10px;
+}
+
+.segunda-section{
+    display: grid;
+    justify-content: space-between;
+    border: 1px solid #00FFFF;
+    width: 1210px;
+    height: 130px;
+    margin-left: 10px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+    padding: 5px 10px 5px 10px;
+}
+
+.btn-azu{
+    background-color: #00FFFF;
+    width: 130px;
+    height: 30px;
+    border: none;
+    border-radius: 4px;
+}
+
+.rodape{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-top: 1px solid #00FFFF;
+  padding: 20px;
+}
+
+.rodape li{
+  margin: 9px;
+}
+
+.sociais{
+  text-decoration: none;
+  color: #00FFFF;
+}
+
+.parte-um-rodape{
+  margin-bottom: 17px;
+}
+
+.parte-um-rodape h2{
+  margin: 10px;
+}
+
+.seila{
+  list-style: none;
+}
+
+.direitos-reservados{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 25px;
+  text-align: center;
+  border-top: 1px solid #00FFFF;
+  padding-top: 6px;
+  padding: 10px;
+}

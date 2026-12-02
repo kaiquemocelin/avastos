@@ -37,8 +37,6 @@ body{
 }
 
 .botoes-nav{
-    display: flex;
-    gap: 10px;
     margin-right: 25px;
 }
 
