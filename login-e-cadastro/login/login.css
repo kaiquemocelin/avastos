@@ -13,11 +13,14 @@ body{
     display: start;
     text-decoration: none;
     color: #fff;
+    display: flex;
+    padding: 50px;
 }
 
 .principal{
     display: flex;
-    margin: 40px;
+    justify-content: center;
+    margin: 140px;
 }
 
 .azul{
@@ -93,4 +96,6 @@ body{
     border-top: 1px solid #00FFFF;
     display: flex;
     justify-content: space-between;
+    height: 20px;
+    margin: 120px;
 }
