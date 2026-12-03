@@ -210,8 +210,10 @@ body{
 .segunda-e-terceira-caixa{
   display: flex;
   gap: 40px;
+  justify-content: center;
   padding: 20px;
 }
+
 .suporte-paciente{
   display: flex;
   width: 220px;
