@@ -22,6 +22,12 @@ body{
   gap: 5px;
 }
 
+.img-medico {
+  display: flex;
+  height: 430px;
+  width: 500px;
+}
+
 .btn-cadastro{
   border: none;
   border-radius: 3px;
