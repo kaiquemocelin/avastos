@@ -38,30 +38,34 @@
         <h2>Entre na sua conta.</h2>
         <p>Informe seus dados de acesso.</p>
       </div>
-        <div class="inputs">
-          <div class="cpf-e-email">
-            <div class="titulo">
-              <label for="id-cpf-e-email">CPF ou E-mail</label>
-            </div>
-            <input type="text" id="id-cpf-e-emai" placeholder="Digite seu CPF ou E-mail" required>
-          </div>
-          <div class="senha">
-            <div class="titulo">
-              <label for="idsenha">Senha</label>
-            </div>
-            <input type="password" id="idsenha" placeholder="Sua senha">
-          </div>
-          <div class="esqueci-minha-senha">
-            <p>Esqueci minha senha</p>
-          </div>
-          <div class="btn">
-            <button class="btn-button">Entrar</button>
-          </div>
-          <div class="cadastro">
-            <p>Ainda não tem conta? <span class="azul">Criar cadastro</span></p>
-          </div>
+    
+    <form>
+      <div class="inputs">
+        <div class="cpf-e-email">
+          <label for="cpfeemail">E-mail</label>
+          <input type="text" id="cpfeemail" name="cpf-e-email" placeholder="Digite seu E-mail" >
+          <p id="resultMessage"></p>
         </div>
-      
+
+        <div class="senha">
+          <label for="idsenha">Senha</label>
+          <input type="password" id="idsenha" name="senha" placeholder="Sua senha" >
+          <p id="passwordMessage"></p>
+        </div>
+
+        <div class="esqueci-minha-senha">
+          <p>Esqueci minha senha</p>
+        </div>
+
+        <div class="btn">
+          <button type="submit" class="btn-button">Entrar</button>
+        </div>
+
+        <div class="cadastro">
+          <p >Ainda não tem conta? <a href="../cadastro/cadastro.html"><span class="azul">Criar cadastro</span></a></p>
+        </div>
+      </div>
+    </form>
     </section>
 
   </main>
@@ -71,6 +75,7 @@
     <p>Juntos por uma vida melhor.</p>
   </footer>
 
+  <script src="login.js"></script>
 </body>
 
 </html>

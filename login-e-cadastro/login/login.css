@@ -59,13 +59,16 @@ body{
     gap: 10px;
 }
 
-#id-cpf-e-emai{
+#cpfeemail{
     background-color: #051315;
     border: 1px solid #00FFFF;
     width: 250px;
     height: 40px;
     border-radius: 4px;
+    color: #fff;
 }
+
+
 
 #idsenha{
     background-color: #051315;
@@ -73,6 +76,7 @@ body{
     width: 250px;
     height: 40px;
     border-radius: 4px;
+    color: #fff;
 }
 
 .esqueci-minha-senha{
@@ -88,6 +92,7 @@ body{
     border: none;
     margin-top: 10px;
     margin-bottom: 10px;
+    cursor: pointer;
 }
 
 .rodape{
