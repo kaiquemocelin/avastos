@@ -3,5 +3,5 @@
 
 [[redirects]]
   from = "/"
-  to = "/html/"
-  status = 302
+  to = "/html/index.html"
+  status = 200
