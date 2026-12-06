@@ -50,6 +50,14 @@ body{
    border-radius: 3px;
    padding: 5px 5px;
    background-color: #00FFFF;
+   cursor: pointer;
+}
+
+.btn-entrar {
+    display: flex;
+    justify-content: center;
+    color: #FFF;
+
 }
 
 .principal{
@@ -80,12 +88,14 @@ body{
 }
 
 .primeira-caixa{
+    display: flex;
     margin: 20px;
     padding: 20px;
     border: 1px solid #00FFFF;
     border-radius: 14px;
     width: 700px;
     height: 680px;
+    justify-content: center;
 }
 
 .parte-cima{
@@ -125,7 +135,7 @@ body{
 
 }
 
-#idata{
+#iddata{
     background-color: #050D0A;
     color: #FFF;
     border: 1px solid #00FFFF;
@@ -171,6 +181,7 @@ body{
     border: none;
     border-radius: 3px;
     padding: 10px 10px;
+    cursor: pointer;
 }
 
 .segunda-caixa{
@@ -235,4 +246,31 @@ body{
   text-align: center;
   border-top: 1px solid #00FFFF;
   padding: 10px;
+}
+
+
+
+#agendamentoMessage,
+#unidadeMessage,
+#dataMessage,
+#horarioMessage,
+#motivoMessage,
+#checkMessage {
+    font-size: 12px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+#agendamentoMessage:empty,
+#unidadeMessage:empty,
+#dataMessage:empty,
+#horarioMessage:empty,
+#motivoMessage:empty,
+#checkMessage:empty {
+    display: none;
+}
+
+.btn-button {
+    cursor: pointer;
 }

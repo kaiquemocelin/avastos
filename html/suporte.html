@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/suporte.css">
     <script src="https://kit.fontawesome.com/b5b8108e4e.js" crossorigin="anonymous"></script>
+    <script src="../js/suporte.js" defer></script>
     <title>Avastos | Suporte</title>
   </head>
 
@@ -16,15 +18,15 @@
 
       <nav>
         <div class="navegacao">
-          <a href="#inicio">Início</a></li>
-          <a href="#servicos">Serviços</a></li>
-          <a href="#suporte">Suporte</a></li>
-          <a href="#agendar">Agendar</a></li>
-          <a href="#consultas">Minhas Consultas</a></li>
+          <a class="decoration" href="../html/index.html">Início</a></li>
+          <a class="decoration" href="../html/servicos.html">Serviços</a></li>
+          <a class="decoration" href="../html/suporte.html">Suporte</a></li>
+          <a class="decoration" href="../html/agendar.html">Agendar</a></li>
+          <a class="decoration" href="../html/consultas.html">Minhas Consultas</a></li>
         </div>
         <div class="botoes-nav">
-          <span class="btn-entrar">Entrar</span>
-          <button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+          <a href="../login-e-cadastro/login/login.html"><span class="btn-entrar">Entrar</span></a>
+          <a href="../login-e-cadastro/cadastro/cadastro.html"><button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button></a>
         </div>
       </nav>
     </header>
@@ -48,37 +50,43 @@
           <h2>Envie sua dúvida</h2>
 
           <img src="../img/icone-de-duvida.png" alt="">
+          <form novalidate>
           <div class="nome">
             <label for="idname">Seu nome:</label>
-            <input type="name" for="idname" placeholder="Digite seu nome" required></input>
+            <input type="text" id="idname" placeholder="Digite seu nome" required>
+            <p id="nomeMessage"></p>
           </div>
           <br>
 
           <div class="email">
-            <label for="idemail">Seu nome:</label>
-            <input type="email" for="idemail" placeholder="avastos@gmail.com" required></input>
+            <label for="idemail">Seu e-mail:</label>
+            <input type="email" id="idemail" placeholder="avastos@gmail.com" required>
+            <p id="emailMessage"></p>
           </div>
           <br>
 
           <div class="Assunto">
             <label for="idassunto"></label>
             <select name="assunto" id="idassunto">
-              <option>Selecione</option>
+              <option value="">Selecione</option>
               <option value="Cadastro">Cadastro</option>
               <option value="Consultas">Consultas</option>
               <option value="Acessibilidade">Acessibilidade</option>
               <option value="Outro assunto">Outro assunto</option>
             </select>
+            <p id="assuntoMessage"></p>
           </div>
           <br><br>
 
           <div class="mensagem">
             <label for="idmensagem">Mensagem</label>
             <textarea name="mensagem" id="idmensagem" placeholder="Escreva sua dúvida..." maxlength="1000"></textarea>
+            <p id="mensagemMessage"></p>
           </div>
           <br>
 
-          <button class="btn-enviar-mensagem">Enviar mensagem<i class="fa-solid fa-arrow-right-long"></i></button>
+          <button type="submit" class="btn-enviar-mensagem">Enviar mensagem<i class="fa-solid fa-arrow-right-long"></i></button>
+          </form>
         </div>
       </section>
 

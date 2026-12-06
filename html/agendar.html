@@ -6,6 +6,7 @@
     <title>Avastos | Agendamento</title>
     <link rel="stylesheet" href="../css/agendar.css">
     <script src="https://kit.fontawesome.com/b5b8108e4e.js" crossorigin="anonymous"></script>
+    <script src="../js/agendar.js" defer></script>
   </head>
 
   <body>
@@ -16,15 +17,15 @@
       </div>
 
       <nav class="navegacao">
-          <a class="decoration" href="#inicio">Início</a></li>
-          <a class="decoration" href="#servicos">Serviços</a></li>
-          <a class="decoration" href="#suporte">Suporte</a></li>
-          <a class="agenda" href="#agendar">Agendar</a></li>
-          <a class="decoration" href="#consultas">Minhas Consultas</a></li>
+          <a class="decoration" href="../html/index.html">Início</a></li>
+          <a class="decoration" href="../html/servicos.html">Serviços</a></li>
+          <a class="decoration" href="../html/suporte.html">Suporte</a></li>
+          <a class="decoration" href="../html/agendar.html">Agendar</a></li>
+          <a class="decoration" href="../html/consultas.html">Minhas Consultas</a></li>
       </nav>
         <div class="botoes-nav">
-          <span class="btn-entrar">Entrar</span>
-          <button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+          <a href="../login-e-cadastro/login/login.html"><span class="btn-entrar">Entrar</span></a>
+          <a href="../login-e-cadastro/cadastro/cadastro.html"><button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button></a>
         </div>
 
     </header>
@@ -54,13 +55,14 @@
             <p>Campos com * são obrigatórios</p>
           </div>
 
+          <form novalidate>
           <div class="labels">
             <div class="tipo-de-agendamento">
                 <div class="titulo">
                   <label class="atendimento" for="idagendamento">Tipo de atendimento*</label>
                 </div>
               <select class="selecao-servico" name="agendamento" id="idagendamento">
-                <option>Selecione um serviço</option>
+                <option value="">Selecione um serviço</option>
                 <option value="clinica-geral">Clínica geral</option>
                 <option value="pediatria">Pediatria</option>
                 <option value="ginecologia">Ginecologia</option>
@@ -68,6 +70,7 @@
                 <option value="exames">Exames</option>
                 <option value="odontologia">Odontologia</option>
               </select>
+              <p id="agendamentoMessage"></p>
             </div>
 
             <div class="unidade-de-saude">
@@ -75,19 +78,21 @@
                   <label class="unidades" for="idunidade">Unidade de saúde*</label>
                 </div>
               <select class="unidadi" name="unidade" id="idunidade">
-                <option>Selecione uma unidade</option>
+                <option value="">Selecione uma unidade</option>
                 <option value="ubs-centro">UBS Centro</option>
                 <option value="UBS-Jardim-das-flores">UBS Jardim das Flores</option>
                 <option value="UBS-Vila-Nova">UBS Vila Nova</option>
                 <option value="UBS-Parque-Esperança">UBS Parque Esperança</option>
               </select>
+              <p id="unidadeMessage"></p>
             </div>
 
             <div class="data">
             
                   <label for="iddata">Data desejada*</label>
             
-              <input type="date" id="idata" required>
+              <input type="date" id="iddata" required>
+              <p id="dataMessage"></p>
             </div>
 
             <div class="horario-preferencial">
@@ -102,24 +107,28 @@
                 <option value="14:00">14:00</option>
                 <option value="15:00">15:00</option>
               </select>
+              <p id="horarioMessage"></p>
             </div>
           </div>
             <div class="motivo-ou-observacoes">
               <label for="idmotivo">Motivo ou observações</label>
-              <textarea name="motivo" id="idmotivo" placeholder="Conte breveamente o motivo do atendimento (opcional)"></textarea>
+              <textarea name="motivo" id="idmotivo" placeholder="Conte breveamente o motivo do atendimento (opcional)" maxlength="1000"></textarea>
+              <p id="motivoMessage"></p>
             </div>
 
             <div class="check">
               <label for="idcheck">
                 <input type="checkbox" name="confirmacao" id="idcheck" required>Confirmo que todos os dados informados estão corretos.
               </label>
+              <p id="checkMessage"></p>
             </div>
     
             
             <div class="ultimo-da-primeira-caixa">
               <p>Este protocolo não envia dados para uma unidade do SUS.</p>
-              <button class="btn-button">Solicitar Agendamento<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+              <button type="submit" class="btn-button">Solicitar Agendamento<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
             </div>
+          </form>
           
         </div>
       </section>
@@ -127,7 +136,7 @@
       <section class="segunda-caixa">
         <img src="../img/Vector-agendar.png" alt="">
         <h2>Antes de agendar</h2>
-        <p>Tenha em mãoes seus documentos e confira os dados antes de enviar a colicitação.</p>
+        <p>Confira os dados antes de enviar a solicitação. <br> Leve para a consulta os seguintes documentos:</p>
 
         <ul>
           <li class="informar">CPF ou Cartão Nacional de Saúde (CNS)</li>

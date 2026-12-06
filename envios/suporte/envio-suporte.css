@@ -1,0 +1,39 @@
+:root {
+    --cor-background: #050F0D;
+    --branco: #FFFFFF;
+    --ciano: #00F0FF;
+    --preto: #000000;
+    --cor-primaria: #051315;
+    --cor-secundaria: #072427;
+    --cor-background-footer: #030907;
+    --cor-cinza: #f2f5f45d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Plus Jakarta Sans;
+}
+
+body {
+    background-color: var(--cor-background);
+    width: 100%;
+    min-height: 100vh;
+    color: var(--branco);
+    font-family: sans-serif;
+}
+
+h1 {
+  display: flex;
+    font-size: 30px;
+    justify-content: center;
+}
+
+.voltar{
+    display: start;
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    padding: 50px;
+}
