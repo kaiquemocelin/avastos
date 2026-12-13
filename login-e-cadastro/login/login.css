@@ -94,3 +94,58 @@ body{
     display: flex;
     justify-content: space-between;
 }
+
+
+/* RESPONSIVIDADE PARA CELULAR */
+
+@media (max-width: 768px){
+
+    .hero{
+        padding: 15px;
+    }
+
+    .principal{
+        flex-direction: column;
+        margin: 15px;
+        gap: 20px;
+    }
+
+    .primeira-caixa{
+        width: 100%;
+        height: auto;
+        min-height: 350px;
+        padding: 25px;
+        gap: 50px;
+    }
+
+    .segunda-caixa{
+        width: 100%;
+        height: auto;
+        padding: 25px;
+        gap: 35px;
+    }
+
+    .caixa-cima{
+        gap: 10px;
+    }
+
+    .inputs{
+        width: 100%;
+    }
+
+    #id-cpf-e-emai,
+    #idsenha,
+    .btn-button{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .rodape{
+        margin: 15px;
+        padding: 15px 0;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+}

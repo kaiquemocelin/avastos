@@ -213,3 +213,191 @@ body{
   padding-top: 6px;
   padding: 10px;
 }
+
+
+/* ============================= */
+/* RESPONSIVIDADE - CONSULTAS */
+/* ============================= */
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+
+  /* CABEÇALHO */
+  .hero {
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .navegacao {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .botoes-nav {
+    margin: 0;
+  }
+
+  /* TÍTULO */
+  .superior-do-site {
+    padding: 10px 15px;
+  }
+
+  .superior-do-site p,
+  .superior-do-site h1 {
+    padding: 5px 0;
+  }
+
+  .superior-do-site h1 {
+    font-size: 26px;
+  }
+
+  /* PRIMEIRA SEÇÃO */
+  .primeira-section {
+    width: calc(100% - 30px);
+    height: auto;
+    margin: 15px;
+    padding: 20px 15px;
+  }
+
+  /* TÍTULO E FILTROS */
+  .info-superior {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 0 0 25px 0;
+  }
+
+  .superior {
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* LISTA DE CONSULTAS */
+  .consultas {
+    gap: 15px;
+    width: 100%;
+  }
+
+  .consultas-cardiologicas,
+  .consultas-rotina,
+  .consultas-geral {
+    width: 100%;
+    height: auto;
+    min-height: 100px;
+    margin-left: 0;
+    padding: 15px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .consulta {
+    min-width: 0;
+    flex: 1;
+    gap: 8px;
+  }
+
+  .doutor {
+    min-width: 0;
+  }
+
+  .doutor h3 {
+    font-size: 16px;
+  }
+
+  .doutor p {
+    font-size: 13px;
+    overflow-wrap: break-word;
+  }
+
+  .elementos {
+    gap: 8px;
+  }
+
+  /* SEGUNDA SEÇÃO */
+  .segunda-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    width: calc(100% - 30px);
+    height: auto;
+    min-height: 150px;
+    margin: 20px 15px;
+    padding: 20px;
+  }
+
+  /* RODAPÉ */
+  .rodape {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .direitos-reservados {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 15px 0;
+  }
+
+}
+
+/* CELULARES MENORES */
+@media (max-width: 480px) {
+
+  .navegacao {
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .superior-do-site h1 {
+    font-size: 23px;
+  }
+
+  .info-superior {
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .btn-transparente {
+    width: auto;
+    padding: 0 10px;
+  }
+
+  .consultas-cardiologicas,
+  .consultas-rotina,
+  .consultas-geral {
+    padding: 12px;
+  }
+
+  .doutor h3 {
+    font-size: 14px;
+  }
+
+  .doutor p {
+    font-size: 12px;
+  }
+
+  .elementos {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .rodape {
+    padding: 20px 15px;
+  }
+
+}

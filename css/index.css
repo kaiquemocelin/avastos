@@ -1,7 +1,11 @@
-*{
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
+
 body{
   color: #FFF;
   background-color: #050D0A;
@@ -308,4 +312,189 @@ body{
   border-top: 1px solid #00FFFF;
   padding-top: 6px;
   padding: 10px;
+}
+
+
+/* ============================= */
+/* RESPONSIVIDADE PARA CELULARES */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+  /* CABEÇALHO */
+  .home {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 15px;
+  }
+
+  .navegacao {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .btns-botoes {
+    justify-content: center;
+  }
+
+  /* INÍCIO */
+  .inicio-pricipal {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .esquerda {
+    width: 100%;
+  }
+
+  .separar {
+    margin: 15px 0;
+  }
+
+  .esquerda-btn {
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+
+  .esquerda-ultima-info {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .direita-primeira-imagem {
+    justify-content: center;
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .direita-primeira-imagem img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  /* INFORMAÇÕES NUMERADAS */
+  .infos-numerados {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    margin-bottom: 40px;
+  }
+
+  .infos-numeradas {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .um-dois-tres {
+    border-right: none;
+    border-bottom: 1px solid #fff;
+    padding: 10px;
+  }
+
+  /* CAIXA DE SERVIÇOS */
+  .primeira-caixa {
+    width: calc(100% - 30px);
+    padding: 20px 15px;
+    min-height: auto;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .protese,
+  .reabilitacao,
+  .atendimentos-especializados,
+  .acompanhamento {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .protese p br {
+    display: none;
+  }
+
+  /* SUPORTE E ÁREA DO PACIENTE */
+  .segunda-e-terceira-caixa {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .suporte-ao-paciente,
+  .area-do-paciente {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    min-height: 250px;
+  }
+
+  .btn-acessar-suporte {
+    margin-top: 25px;
+    margin-bottom: 10px;
+  }
+
+  .fazer-cadastro {
+    margin-top: 25px;
+    margin-bottom: 10px;
+  }
+
+  /* RODAPÉ */
+  .rodape {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .direitos-reservados {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 15px 0;
+  }
+
+}
+
+/* CELULARES MENORES */
+@media (max-width: 480px) {
+
+  .navegacao {
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .inicio-pricipal {
+    padding: 15px;
+  }
+
+  .esquerda-btn {
+    gap: 12px;
+  }
+
+  .primeira-caixa {
+    padding: 20px 12px;
+  }
+
+  .titulo-caixa h2 {
+    font-size: 22px;
+  }
+
+  .cards {
+    gap: 15px;
+  }
+
+  .suporte-ao-paciente,
+  .area-do-paciente {
+    padding: 15px;
+  }
+
+  .rodape {
+    padding: 20px 15px;
+  }
+
 }

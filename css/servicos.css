@@ -199,3 +199,141 @@ body{
   padding-top: 6px;
   padding: 10px;
 }
+
+
+/* ============================= */
+/* RESPONSIVIDADE - SERVIÇOS */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+  /* CABEÇALHO */
+  .hero {
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  .navegacao {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .botoes-nav {
+    margin-right: 0;
+  }
+
+  /* TÍTULO DA PÁGINA */
+  .superior-do-site {
+    margin: 25px 20px;
+  }
+
+  .baixo {
+    max-width: 100%;
+  }
+
+  /* PRIMEIRA E SEGUNDA FILEIRAS */
+  .primeira-caixa,
+  .segunda-caixa {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    margin: 0 15px 20px;
+  }
+
+  /* CARDS */
+  .proteses-e-orteses,
+  .reabilitacao,
+  .atendimentos-especializados,
+  .acompanhamento,
+  .prevencao,
+  .acessibilidade {
+    width: 100%;
+    height: auto;
+    min-height: 150px;
+    padding: 18px;
+  }
+
+  .item {
+    margin-top: 8px;
+    overflow-wrap: break-word;
+  }
+
+  /* IMAGENS DOS CARDS */
+  .proteses-e-orteses img,
+  .reabilitacao img,
+  .atendimentos-especializados img,
+  .acompanhamento img,
+  .prevencao img,
+  .acessibilidade img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* CAIXA DE ORIENTAÇÃO */
+  .terceira-caixa {
+    width: calc(100% - 30px);
+    margin: 35px 15px;
+    padding: 25px 20px;
+  }
+
+  .terceira-caixa p {
+    margin-top: 8px;
+  }
+
+  /* RODAPÉ */
+  .rodape {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .direitos-reservados {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 15px 0;
+  }
+
+}
+
+/* CELULARES MENORES */
+@media (max-width: 480px) {
+
+  .navegacao {
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .superior-do-site {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  .superior-do-site h1 {
+    font-size: 28px;
+  }
+
+  .baixo {
+    font-size: 16px;
+  }
+
+  .terceira-caixa h2 {
+    font-size: 22px;
+  }
+
+  .terceira-caixa {
+    padding: 20px 15px;
+  }
+
+  .rodape {
+    padding: 20px 15px;
+  }
+
+}
