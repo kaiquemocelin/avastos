@@ -26,11 +26,18 @@ body{
   gap: 5px;
 }
 
+.img-medico {
+  display: flex;
+  height: 430px;
+  width: 500px;
+}
+
 .btn-cadastro{
   border: none;
   border-radius: 3px;
   padding: 5px 5px;
   background-color: #00FFFF;
+  cursor: pointer;
 }
 
 .navegacao{
@@ -82,10 +89,12 @@ body{
   border-radius: 3px;
   padding: 7px 10px;
   background-color: #00FFFF;
+  cursor: pointer;
 }
 
 .btn-conhecer-servicos{
   color: #00FFFF;
+  cursor: pointer;
 }
 
 .esquerda-btn{
@@ -198,7 +207,8 @@ body{
   background-color: #00FFFF;
   border: none;
   border-radius: 3px;
-  padding: 10px 10px 
+  padding: 10px 10px;
+  cursor: pointer;
 }
 
 .suporte-ao-paciente{
@@ -214,8 +224,10 @@ body{
 .segunda-e-terceira-caixa{
   display: flex;
   gap: 40px;
+  justify-content: center;
   padding: 20px;
 }
+
 .suporte-paciente{
   display: flex;
   width: 220px;
@@ -233,6 +245,7 @@ body{
   border-radius: 3px;
   padding: 8px 8px;
   margin-top: 70px; 
+  cursor: pointer;
 }
 
 .area-do-paciente{
@@ -262,6 +275,7 @@ body{
   border-radius: 3px;
   padding: 8px 8px;
   margin-top: 54px;
+  cursor: pointer;
 
 }
 
@@ -271,6 +285,7 @@ body{
   color: #FFF;
   padding: 8px 8px;
   border-radius: 3px;
+  cursor: pointer;
 }
 
 .rodape{

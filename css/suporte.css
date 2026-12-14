@@ -1,0 +1,541 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  color: #FFF;
+  background-color: #050D0A;
+}
+
+.azul{
+    color: #00FFFF;
+}
+
+/* CABEÇALHO */
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-left: 25px;
+}
+
+.hero{
+    margin-top: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navegacao{
+    display: flex;
+    gap: 25px;
+}
+
+.none{
+    text-decoration: none;
+    color: #FFF;
+}
+
+.botoes-nav{
+    margin-right: 25px;
+}
+
+.btn-agendamento{
+    background-color: #00FFFF;
+    border: none;
+    width: 180px;
+    height: 30px;
+    border-radius: 4px;
+    padding: 0px 4px;
+}
+
+/* COMPATIBILIDADE COM O HTML DE SUPORTE */
+
+header{
+    margin-top: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav{
+    display: contents;
+}
+
+.marca span{
+    color: #00FFFF;
+}
+
+.decoration{
+    text-decoration: none;
+    color: #FFF;
+}
+
+.btn-entrar{
+    cursor: pointer;
+    margin-right: 10px;
+    color: #FFF;
+}
+
+.btn-cadastro{
+    background-color: #00FFFF;
+    border: none;
+    width: 180px;
+    height: 30px;
+    border-radius: 4px;
+    padding: 0px 4px;
+    cursor: pointer;
+}
+
+header + hr{
+    display: none;
+}
+
+/* PARTE SUPERIOR DO SITE */
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 100px;
+    position: relative;
+}
+
+.superior-do-site{
+    display: grid;
+    gap: 10px;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 30px;
+    grid-column: 1 / 3;
+}
+
+.superior{
+    display: grid;
+    gap: 10px;
+}
+
+.superior p{
+    font-size: 14px;
+}
+
+.superior p:nth-child(2){
+    color: #00FFFF;
+}
+
+.superior h1{
+    color: #00FFFF;
+    font-size: 50px;
+    margin-bottom: 6px;
+}
+
+.superior p:last-child{
+    margin-bottom: 5px;
+    color: #CCC;
+}
+
+/* PRIMEIRA CAIXA */
+
+.centro-primeira-caixa{
+    margin-left: 25px;
+}
+
+.primeira-caixa{
+    border: 1px solid #00FFFF;
+    border-radius: 8px;
+    padding: 25px;
+    min-height: 530px;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.primeira-caixa h2{
+    margin-left: 35px;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.primeira-caixa > img{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+}
+
+.nome{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.email{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.Assunto{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.mensagem{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label{
+    font-size: 14px;
+}
+
+input{
+    background-color: #050D0A;
+    color: #FFF;
+    border: 1px solid #00FFFF;
+    border-radius: 4px;
+    width: 100%;
+    height: 35px;
+    padding: 0px 10px;
+    box-sizing: border-box;
+}
+
+select{
+    background-color: #050D0A;
+    color: #FFF;
+    border: 1px solid #00FFFF;
+    border-radius: 4px;
+    width: 100%;
+    height: 35px;
+    padding: 0px 10px;
+}
+
+option{
+    background-color: #050D0A;
+    color: #FFF;
+}
+
+textarea{
+    background-color: #050D0A;
+    color: #FFF;
+    border: 1px solid #00FFFF;
+    border-radius: 4px;
+    width: 100%;
+    height: 130px;
+    padding: 10px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.btn-enviar-mensagem{
+    background-color: #00FFFF;
+    border: none;
+    width: 160px;
+    height: 35px;
+    border-radius: 4px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-enviar-mensagem i{
+    margin-left: 10px;
+}
+
+/* SEGUNDA CAIXA */
+
+.centro-segunda-caixa{
+    margin-right: 25px;
+}
+
+.segunda-caixa{
+    border: 1px solid #00FFFF;
+    border-radius: 8px;
+    padding: 25px;
+    min-height: 530px;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.segunda-caixa h2{
+    margin-left: 35px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.segunda-caixa > img{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+}
+
+.perguntas-frequentes{
+    display: grid;
+    gap: 12px;
+}
+
+.perguntas-frequentes summary{
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.perguntas-frequentes p{
+    font-size: 13px;
+    color: #CCC;
+    margin-top: 5px;
+    margin-left: 18px;
+}
+
+/* ÍCONE DE TELEFONE */
+
+.telefone-icone{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #00FFFF;
+    border-radius: 50%;
+    background-color: #050D0A;
+    width: 55px;
+    height: 55px;
+    position: absolute;
+    right: 0px;
+    bottom: -85px;
+    cursor: pointer;
+}
+
+.telefone-icone img{
+    width: 30px;
+    height: 30px;
+}
+
+/* CAIXA DE ATENDIMENTO */
+
+.caixa-atendimento{
+    display: none;
+    background-color: #08191D;
+    border: 2px solid #00FFFF;
+    border-radius: 10px;
+    width: 350px;
+    padding: 15px;
+    position: absolute;
+    right: 25px;
+    bottom: 105px;
+    z-index: 10;
+}
+
+.caixa-atendimento::after{
+    content: "";
+    background-color: #08191D;
+    border-right: 2px solid #00FFFF;
+    border-bottom: 2px solid #00FFFF;
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    bottom: -8px;
+    right: 10px;
+    transform: rotate(45deg);
+}
+
+.titulo-atendimento{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.titulo-atendimento img{
+    border: 2px solid #00FFFF;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 8px;
+}
+
+.titulo-atendimento h3{
+    font-size: 18px;
+}
+
+.descricao-atendimento{
+    font-size: 13px;
+    margin-left: 60px;
+    margin-bottom: 15px;
+}
+
+.horario-atendimento{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #CCC;
+    border-bottom: 1px solid #CCC;
+    padding: 10px 0px;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.horario-atendimento i{
+    color: #00FFFF;
+    font-size: 22px;
+}
+
+.btn-ligar{
+    display: block;
+    background-color: #00FFFF;
+    border: none;
+    width: 180px;
+    height: 30px;
+    border-radius: 4px;
+    margin: 0px auto;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.fechar-atendimento{
+    display: block;
+    background-color: transparent;
+    color: #00FFFF;
+    border: none;
+    margin: 8px auto 0px;
+    cursor: pointer;
+}
+
+/* RODAPÉ */
+
+footer{
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 15px;
+    border-top: 1px solid #00FFFF;
+    padding: 20px;
+}
+
+footer > hr:first-child{
+    display: none;
+}
+
+footer > h2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #00FFFF;
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 20px;
+}
+
+.hexagono{
+    width: 20px;
+    height: 20px;
+}
+
+footer > p:nth-of-type(1){
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 14px;
+}
+
+footer ul{
+    list-style: none;
+}
+
+footer ul h2{
+    color: #00FFFF;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+footer li{
+    margin: 9px 0px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+footer li i{
+    margin-left: 5px;
+    font-size: 10px;
+}
+
+footer ul:nth-of-type(1){
+    grid-column: 2;
+    grid-row: 1 / 4;
+}
+
+footer ul:nth-of-type(2){
+    grid-column: 3;
+    grid-row: 1 / 4;
+}
+
+.footer-redes-socias{
+    grid-column: 1;
+    grid-row: 3;
+    margin-top: 10px;
+}
+
+.footer-redes-socias h2{
+    color: #00FFFF;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.footer-redes-socias a{
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.footer-redes-socias img{
+    width: 25px;
+    height: 25px;
+}
+
+footer > hr:last-of-type{
+    grid-column: 1 / 4;
+    grid-row: 4;
+    margin-top: 15px;
+    border: none;
+    border-top: 1px solid #00FFFF;
+}
+
+.direitos-reservados{
+    grid-column: 1 / 3;
+    grid-row: 5;
+    font-size: 13px;
+}
+
+footer > p:last-child{
+    grid-column: 3;
+    grid-row: 5;
+    text-align: right;
+    font-size: 13px;
+}
+
+
+
+
+
+#nomeMessage,
+#emailMessage,
+#assuntoMessage,
+#mensagemMessage {
+    font-size: 12px;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+#nomeMessage:empty,
+#emailMessage:empty,
+#assuntoMessage:empty,
+#mensagemMessage:empty {
+    display: none;
+}
+
+.btn-enviar-mensagem {
+    cursor: pointer;
+}

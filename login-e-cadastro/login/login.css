@@ -13,11 +13,14 @@ body{
     display: start;
     text-decoration: none;
     color: #fff;
+    display: flex;
+    padding: 50px;
 }
 
 .principal{
     display: flex;
-    margin: 40px;
+    justify-content: center;
+    margin: 140px;
 }
 
 .azul{
@@ -56,13 +59,16 @@ body{
     gap: 10px;
 }
 
-#id-cpf-e-emai{
+#cpfeemail{
     background-color: #051315;
     border: 1px solid #00FFFF;
     width: 250px;
     height: 40px;
     border-radius: 4px;
+    color: #fff;
 }
+
+
 
 #idsenha{
     background-color: #051315;
@@ -70,6 +76,7 @@ body{
     width: 250px;
     height: 40px;
     border-radius: 4px;
+    color: #fff;
 }
 
 .esqueci-minha-senha{
@@ -85,6 +92,7 @@ body{
     border: none;
     margin-top: 10px;
     margin-bottom: 10px;
+    cursor: pointer;
 }
 
 .rodape{
@@ -93,6 +101,7 @@ body{
     border-top: 1px solid #00FFFF;
     display: flex;
     justify-content: space-between;
+<<<<<<< HEAD
 }
 
 
@@ -149,3 +158,8 @@ body{
     }
 
 }
+=======
+    height: 20px;
+    margin: 120px;
+}
+>>>>>>> 51f8c30f1aa9f0dc8ef16222d5fa8a6d0d48b83b

@@ -27,8 +27,21 @@ body{
 }
 
 .navegacao{
+    text-decoration: none;
+    color: #FFF;
     display: flex;
-    gap: 25px;
+    gap: 30px;
+}
+
+.decoration{
+   text-decoration: none;
+   color: #FFF;
+}
+
+.botoes-nav{
+    align-items: center;
+    display: flex;
+    gap: 16px;
 }
 
 .none{
@@ -47,6 +60,7 @@ body{
     height: 30px;
     border-radius: 4px;
     padding: 0px 4px;
+    cursor: pointer;
 }
 
 .superior-do-site{
@@ -75,6 +89,7 @@ body{
     gap: 23px;
     margin-bottom: 40px;
     margin-left: 25px;
+    justify-content: center;
 }
 
 .proteses-e-orteses{
@@ -110,6 +125,7 @@ body{
     align-items: center;
     gap: 23px;
     margin-left: 25px;
+    justify-content: center;
 }
 
 .acompanhamento{
@@ -144,6 +160,12 @@ body{
     padding: 40px 20px;
     width: 1163px;
     margin-left: 25px;
+    
+}
+
+.terceira {
+    display: flex;
+    justify-content: center;  
 }
 
 .butoon{
@@ -153,6 +175,7 @@ body{
     height: 30px;
     border-radius: 4px;
     margin-top: 15px;
+    cursor: pointer;
 }
 
 .rodape{
